@@ -1,0 +1,1 @@
+N tem wiki, é so algo q eu fiz pra testar meu conhecimento fraco de programacao enquanto fazia um trabalho da escola
